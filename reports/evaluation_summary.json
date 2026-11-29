@@ -1,6 +1,6 @@
 {
   "project": "FairPrice BD",
-  "generated": "2026-11-28",
+  "generated": "2026-11-29",
   "horizon_days": 14,
   "validation": {
     "scheme": "walk-forward monthly expanding window (zero future leakage)",
@@ -9,23 +9,23 @@
   },
   "commodities": {
     "onion_local": {
-      "latest_date": "2026-11-26",
+      "latest_date": "2026-11-29",
       "latest_price": 50.0,
       "latest_status": "Normal",
-      "series_days": 1130,
+      "series_days": 1133,
       "model": {
-        "n_days": 1130,
-        "coverage80": 0.79,
+        "n_days": 1133,
+        "coverage80": 0.791,
         "coverage95": 0.923,
-        "median_width80_pct": 37.0,
-        "unusual_per100_normal_days": 6.6
+        "median_width80_pct": 37.1,
+        "unusual_per100_normal_days": 6.58
       },
       "baseline": {
-        "n_days": 1130,
-        "coverage80": 0.521,
+        "n_days": 1133,
+        "coverage80": 0.523,
         "coverage95": 0.704,
         "median_width80_pct": 33.1,
-        "unusual_per100_normal_days": 29.2
+        "unusual_per100_normal_days": 29.11
       },
       "false_alarm_reduction_x": 4.42
     },
@@ -51,67 +51,67 @@
       "false_alarm_reduction_x": 3.0
     },
     "egg_farm": {
-      "latest_date": "2026-11-26",
+      "latest_date": "2026-11-29",
       "latest_price": 43.5,
       "latest_status": "Normal",
-      "series_days": 1130,
+      "series_days": 1133,
       "model": {
-        "n_days": 1130,
+        "n_days": 1133,
         "coverage80": 0.833,
         "coverage95": 0.936,
-        "median_width80_pct": 14.5,
-        "unusual_per100_normal_days": 6.45
+        "median_width80_pct": 14.4,
+        "unusual_per100_normal_days": 6.43
       },
       "baseline": {
-        "n_days": 1130,
-        "coverage80": 0.524,
-        "coverage95": 0.717,
+        "n_days": 1133,
+        "coverage80": 0.523,
+        "coverage95": 0.715,
         "median_width80_pct": 11.8,
-        "unusual_per100_normal_days": 26.13
+        "unusual_per100_normal_days": 26.37
       },
-      "false_alarm_reduction_x": 4.05
+      "false_alarm_reduction_x": 4.1
     },
     "potato": {
-      "latest_date": "2026-11-26",
+      "latest_date": "2026-11-29",
       "latest_price": 27.5,
       "latest_status": "Normal",
-      "series_days": 1130,
+      "series_days": 1133,
       "model": {
-        "n_days": 1130,
+        "n_days": 1133,
         "coverage80": 0.796,
         "coverage95": 0.926,
         "median_width80_pct": 34.9,
-        "unusual_per100_normal_days": 8.07
+        "unusual_per100_normal_days": 8.05
       },
       "baseline": {
-        "n_days": 1130,
-        "coverage80": 0.527,
-        "coverage95": 0.743,
+        "n_days": 1133,
+        "coverage80": 0.529,
+        "coverage95": 0.744,
         "median_width80_pct": 23.6,
-        "unusual_per100_normal_days": 23.92
+        "unusual_per100_normal_days": 23.85
       },
       "false_alarm_reduction_x": 2.96
     },
     "green_chili": {
-      "latest_date": "2026-11-26",
+      "latest_date": "2026-11-29",
       "latest_price": 100.0,
       "latest_status": "Normal",
-      "series_days": 1105,
+      "series_days": 1108,
       "model": {
-        "n_days": 1105,
-        "coverage80": 0.791,
+        "n_days": 1108,
+        "coverage80": 0.792,
         "coverage95": 0.937,
-        "median_width80_pct": 95.7,
-        "unusual_per100_normal_days": 4.9
+        "median_width80_pct": 94.4,
+        "unusual_per100_normal_days": 4.89
       },
       "baseline": {
-        "n_days": 1105,
-        "coverage80": 0.66,
-        "coverage95": 0.811,
-        "median_width80_pct": 86.5,
-        "unusual_per100_normal_days": 17.39
+        "n_days": 1108,
+        "coverage80": 0.658,
+        "coverage95": 0.81,
+        "median_width80_pct": 86.2,
+        "unusual_per100_normal_days": 17.53
       },
-      "false_alarm_reduction_x": 3.55
+      "false_alarm_reduction_x": 3.58
     }
   },
   "events": [
@@ -259,8 +259,8 @@
     {
       "target_fa": 5,
       "method": "model",
-      "threshold": 1.36,
-      "actual_fa": 4.94,
+      "threshold": 1.34,
+      "actual_fa": 4.99,
       "events": 7,
       "detected": 6,
       "median_lead": 13.0,
@@ -270,7 +270,7 @@
       "target_fa": 10,
       "method": "model",
       "threshold": 0.86,
-      "actual_fa": 9.88,
+      "actual_fa": 9.85,
       "events": 7,
       "detected": 7,
       "median_lead": 16.0,
@@ -290,7 +290,7 @@
       "target_fa": 2,
       "method": "baseline",
       "threshold": 4.9,
-      "actual_fa": 1.99,
+      "actual_fa": 1.98,
       "events": 7,
       "detected": 4,
       "median_lead": 10.0,
@@ -299,8 +299,8 @@
     {
       "target_fa": 5,
       "method": "baseline",
-      "threshold": 2.86,
-      "actual_fa": 4.96,
+      "threshold": 2.84,
+      "actual_fa": 4.99,
       "events": 7,
       "detected": 6,
       "median_lead": 16.5,
@@ -310,7 +310,7 @@
       "target_fa": 10,
       "method": "baseline",
       "threshold": 1.94,
-      "actual_fa": 9.99,
+      "actual_fa": 9.96,
       "events": 7,
       "detected": 7,
       "median_lead": 20.0,
@@ -323,7 +323,7 @@
       "events_flagged_before_confirm": 6,
       "median_extra_lead_days": 3.0,
       "max_extra_lead_days": 40,
-      "mean_normal_emerging_per_100d": 2.45
+      "mean_normal_emerging_per_100d": 2.5
     },
     "reporting_guard": {
       "gap_widened_days": 190,
@@ -376,7 +376,7 @@
           "caution_days": 14,
           "degraded_days": 0,
           "post_gap_capped_days": 0,
-          "emerging_days": 51
+          "emerging_days": 54
         }
       }
     }
