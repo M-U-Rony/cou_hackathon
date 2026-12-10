@@ -2167,6 +2167,7 @@ date,location,precip_mm
 2026-12-06,bogura,0.0
 2026-12-07,bogura,0.0
 2026-12-08,bogura,0.0
+2026-12-09,bogura,0.0
 2021-01-01,dhaka,0.0
 2021-01-02,dhaka,0.0
 2021-01-03,dhaka,0.0
@@ -4335,6 +4336,7 @@ date,location,precip_mm
 2026-12-06,dhaka,0.0
 2026-12-07,dhaka,0.0
 2026-12-08,dhaka,0.0
+2026-12-09,dhaka,0.0
 2021-01-01,faridpur,0.0
 2021-01-02,faridpur,0.0
 2021-01-03,faridpur,0.0
@@ -6503,6 +6505,7 @@ date,location,precip_mm
 2026-12-06,faridpur,0.0
 2026-12-07,faridpur,0.0
 2026-12-08,faridpur,0.0
+2026-12-09,faridpur,0.0
 2021-01-01,jessore,0.0
 2021-01-02,jessore,0.0
 2021-01-03,jessore,0.0
@@ -8671,6 +8674,7 @@ date,location,precip_mm
 2026-12-06,jessore,0.0
 2026-12-07,jessore,0.0
 2026-12-08,jessore,0.0
+2026-12-09,jessore,0.0
 2021-01-01,pabna,0.0
 2021-01-02,pabna,0.0
 2021-01-03,pabna,0.0
@@ -10839,6 +10843,7 @@ date,location,precip_mm
 2026-12-06,pabna,0.0
 2026-12-07,pabna,0.0
 2026-12-08,pabna,0.0
+2026-12-09,pabna,0.0
 2021-01-01,rajshahi,0.0
 2021-01-02,rajshahi,0.0
 2021-01-03,rajshahi,0.0
@@ -13007,3 +13012,4 @@ date,location,precip_mm
 2026-12-06,rajshahi,0.0
 2026-12-07,rajshahi,0.0
 2026-12-08,rajshahi,0.0
+2026-12-09,rajshahi,0.0
